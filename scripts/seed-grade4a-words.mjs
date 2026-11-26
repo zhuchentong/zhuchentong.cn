@@ -25,7 +25,7 @@ const units = [
   {
     unitNumber: 1,
     words: [
-      ['PE', '/ˌpiː ˈiː/', '(体育) 课'],
+      ['PE', '/ˌpiː ˈiː/', '体育（课）'],
       ['job', '/dʒɒb/', '工作；职业'],
       ['doctor', '/ˈdɒktə(r)/', '医生'],
       ['farmer', '/ˈfɑːmə(r)/', '农场主；农民'],
@@ -70,7 +70,7 @@ const units = [
     words: [
       ['afternoon', '/ˌɑːftəˈnuːn/', '下午'],
       ['there', '/ðeə(r)/', '（表示存在或发生）在那里'],
-      ['playground', '/ˈpleɪɡraʊnd/', '操场；球场'],
+      ['playground', '/ˈpleɪɡraʊnd/', '游乐场；操场'],
       ['park', '/pɑːk/', '公园'],
       ['over', '/ˈəʊvə(r)/', '在……的远端（或对面）'],
       ['hospital', '/ˈhɒspɪtl/', '医院'],
@@ -94,13 +94,15 @@ const units = [
       ['firefighter', '/ˈfaɪəfaɪtə(r)/', '消防队员'],
       ['why', '/waɪ/', '为什么'],
       ['driver', '/ˈdraɪvə(r)/', '司机'],
+      /** important 为多教材共享词，沿用全局释义，避免覆盖其他教材 */
+      ['important', '/ɪmˈpɔːtnt/', 'adj. 重要的'],
       ['cleaner', '/ˈkliːnə(r)/', '清洁工'],
       ['cook', '/kʊk/', COOK_MEANING],
-      ['delivery driver', '/dɪˈlɪvəri ˈdraɪvə(r)/', '快递员'],
+      ['delivery worker', '/dɪˈlɪvəri ˈwɜːkə(r)/', '快递员'],
       ['police officer', '/pəˈliːs ˈɒfɪsə(r)/', '警察；警员'],
-      ['a lot of', '/ə ˈlɒt əv/', '许多'],
+      ['a lot of', '/ə ˈlɒt əv/', '大量；许多'],
       ['now', '/naʊ/', '现在'],
-      ['make the bed', '/meɪk ðə bed/', '整理床铺；铺床'],
+      ['make the bed', '/meɪk ðə bed/', '铺床'],
       ['old', '/əʊld/', '过去的；年纪大的；老的'],
       ['tell', '/tel/', '讲述；告诉'],
       ['everyone', '/ˈevriwʌn/', '每人'],
